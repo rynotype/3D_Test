@@ -1,6 +1,7 @@
 # 3D_Test
 
-Two browser games. No build step: open `index.html` and pick one.
+Browser games. No build step.
 
-- `carrollton-square/` - first-person walk around downtown Carrollton, TX
-- `coat-check/` - 3D street brawler
+- `index.html` - Carrollton Square, a first-person walk around downtown Carrollton, TX. This is what the site opens.
+- `coat-check/` - Coat Check, a 3D street brawler.
+- `carrollton-square/` - sends the old link to the main page.
